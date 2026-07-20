@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>양식(Form)</title>
+</head>
+<body>
+    <form action="#" method="get"> 
+        <!-- 4,5과정은 가야 위의 코드를 제대로 이해할수 있음 -->
+        <fieldset>
+            <div>
+                <span>이메일</span>
+                <input type="text" placeholder="test123@gmail.com">
+            </div>
+            <div>
+                <span>비밀번호</span>
+                <input type="password" placeholder="비밀번호 입력">
+            </div>
+        </fieldset>
+        <fieldset>
+            <span>학과명</span>
+            <input type="text" list="dep-list">
+            <datalist id="dep-list">
+                <option value="컴퓨터공학과"></option>
+                <option value="인공지능학과"></option>
+                <option value="경영학과"></option>
+                <option value="영어영문과"></option>
+            </datalist>
+        </fieldset>
+        <fieldset>
+            <textarea rows="2" cols="10"></textarea>
+        </fieldset>
+
+        <fieldset>
+            <legend>취미</legend>
+            <div>
+                <label><input type="checkbox" name="hobbies" id="hobby1" value="피아노"><span>피아노</span></label>
+                <label><input type="checkbox" name="hobbies" id="hobby2" value="등산"><span>등산</span></label>
+                <label><input type="checkbox" name="hobbies" id="hobby3" value="야구보기"><span>야구보기</span></label>
+                <label><input type="checkbox" name="hobbies" id="hobby4" value="산책"><span>산책</span></label>
+                <label for="check"><span>공원산책</span></label>
+            </div>
+        </fieldset>      
+
+        <fieldset>
+            <legend>성별</legend>
+            <div>
+                <label><input type="radio" value="남" name="gender"><span>남</span></label>
+                <label><input type="radio" value="여" name="gender"><span>여</span></label>
+                <label><input type="radio" value="선택안함" name="gender"><span>선택안함</span></label>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <button type="button">버튼</button>
+            <button type="submit">전송</button>
+            <button type="reset">리셋</button>
+        </fieldset>
+
+        <fieldset>
+            <input name="img" type="file">
+            <input name="img" type="file" multiple>
+        </fieldset>   
+        <fieldset>
+            <div><span>색상</span><input type="color"></div>
+            <div><span>날짜</span><input type="date"></div>
+            <div><span>날찌</span><input type="datetime-local"></div>
+        </fieldset>
+    </form>
+    <div style="height: 1000px"></div>
+    <input type="checkbox" name="" id="check" value="공원산책">
+
+</body>
+</html>
